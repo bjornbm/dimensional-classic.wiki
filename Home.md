@@ -9,9 +9,9 @@ library is designed to, as far as is practical, enforce/encourage
 
 A spin-off of dimensional is the [numtype](numtype) library which provides a type-level representation of integers. Numtype is a dependency of the dimensional library.
 
-For documentation: see _Conclusion and usage_ in the [original announcement](http://www.haskell.org/pipermail/haskell/2006-December/018993.html), the [literate haskell code](http://code.haskell.org/dimensional/) or the [examples](http://code.google.com/p/dimensional/w/list?q=label:Example) in the wiki.
+For documentation: see _Conclusion and usage_ in the [original announcement](http://www.haskell.org/pipermail/haskell/2006-December/018993.html), the [literate haskell code](http://code.haskell.org/dimensional/) or the examples in the wiki.
 
-The latest release can be installed with `cabal install dimensional` or downloaded from [here](http://code.google.com/p/dimensional/wiki/Downloads?tm=2) or [Hackage](http://hackage.haskell.org/).
+The latest release can be installed with `cabal install dimensional` or downloaded from [Hackage](http://hackage.haskell.org/).
 
 In addition to the standard dimensional built on Functional Dependencies there is an experimental implementation of dimensional built on (open) Type Families. See [Downloads](Downloads).
 
