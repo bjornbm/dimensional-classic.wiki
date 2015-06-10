@@ -1,7 +1,7 @@
 This library Dimensional (http://dimensional.googlecode.com) defines what someone referred to as a EDSL for working with physical units. The library leverages the Haskell type checker to provide static checking of physical dimensions. Without  doing this I don't know how I could make such checking static.
 
 The downside of this is that while you will be informed at compile time if you physical calculations are incorrect the error message itself is rarely useful. Here is an example with lines numbered:
-```
+```haskell
   1 import Numeric.Units.Dimensional.Prelude
   2 import qualified Prelude
   3
@@ -34,7 +34,7 @@ DSLTest.hs:1:0:
 I think you will agree that this isn't very helpful in pin-pointing the problem. The compiler is pointing at the definition of `r_GEO` which is twice removed from the actual offender. Stuff like this can make EDSLs difficult to debug.
 
 In this particular example adding type signatures to all definitions will allow the compiler to pin-point the error. In literate haskell:
-```
+```lhaskell
 
 > import Numeric.Units.Dimensional.Prelude
 > import Numeric.NumType (Zero, Pos3, Neg2)
