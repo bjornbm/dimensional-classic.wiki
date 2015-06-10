@@ -1,10 +1,11 @@
 # dimensional #
 
-The dimensional package source code is in a Darcs repository at http://code.haskell.org/dimensional. To check it out do:
+The dimensional package source code is in a Git repository at http://github.com/bjornbm/dimensional. To check it out do:
 
 ```
-darcs get http://code.haskell.org/dimensional/
+git clone git://github.com/bjornbm/dimensional.git
 ```
+
 
 
 # numtype #
