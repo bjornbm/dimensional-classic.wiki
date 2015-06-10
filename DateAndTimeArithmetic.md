@@ -5,7 +5,7 @@ only when time differences are involved in calculations with other
 quantities. In order to convert between the 'DiffTime' data type
 in the 'Data.Time' library and 'Time' quantities we provide the
 functions 'fromDiffTime' and 'toDiffTime'.
-```
+```haskell
 
 > fromDiffTime :: (Fractional a) => DiffTime -> Time a
 > toDiffTime :: (Real a, Fractional a) => Time a -> DiffTime
