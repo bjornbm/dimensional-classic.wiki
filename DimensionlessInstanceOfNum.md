@@ -3,11 +3,11 @@
 Earlier it was perceived as beneficial to make 'Dimensionless' and instance of 'Num', 'Floating' et al. The benefit would be that literal constants could be used in expressions when the type of the constant could be inferred to 'Dimensionless'.
 
 Example without 'Num' instance:
-```
+```haskell
 > f x = x + (2 *~ one) * x  -- The literal '2' must but multiplied by a unit.
 ```
 Example with 'Num' instance:
-```
+```haskell
 > f x = x + 2 * x  -- The literal '2' is inferred to be 'Dimensionless'.
 ```
 
@@ -24,13 +24,13 @@ In Dimensional 0.3 'Dimensionless' was indeed made an instance of 'Num' et al. H
 In many cases the type of a literal constant cannot be inferred unless the function has an explicit type signature.
 
 For example, the type of '2' below cannot be inferred without explicit type signature.
-```
+```haskell
 > kineticEnergy = m * v ^ pos2 / 2
 ```
 TODO: Show the compiler error message.
 
 We add the type signature.
-```
+```haskell
 > kineticEnergy :: Num a => Mass a -> Velocity a -> Energy a
 ```
 
@@ -46,7 +46,7 @@ TODO: Add example.
 ## Type constraints for polymorphic functions ##
 
 Type constraints with MPTC or type synonyms not valid in Haskell 98:
-```
+```haskell
 > f :: (Num a, Num (Dimensionless a)) => Quantity d a -> Quantity d a
 > f x = x + 2 * sin x
 ```
