@@ -12,7 +12,7 @@ empirically better known that the magnitudes of 'G' and 'M' individually.
 **The problem:** Given two representations of the same satellite orbit -- one
 using the cartesian state vector and using keplerian elements, both at the
 same epoch -- determine the value of 'mu' used to convert between the two.
-```
+```lhaskell
 
 > module GM where
 
@@ -21,7 +21,7 @@ same epoch -- determine the value of 'mu' used to convert between the two.
 
 ```
 The state vector describing the orbit at epoch.
-```
+```lhaskell
 
 > x     =   4383.9449203752        *~ kilo meter
 > y     = (-41940.917505092)       *~ kilo meter
@@ -32,21 +32,21 @@ The state vector describing the orbit at epoch.
 
 ```
 From the state vector we calculate the distance from the reference frame center at epoch and the velocity squared at epoch.
-```
+```lhaskell
 
 > r = sqrt (x ^ pos2 + y ^ pos2 + z ^ pos2)
 > v = sqrt (x_dot ^ pos2 + y_dot ^ pos2 + z_dot ^ pos2)
 
 ```
 The kinetic energy per unit mass at epoch is a function of the velocity.
-```
+```lhaskell
 
 > e_kin :: EnergyPerUnitMass Double
 > e_kin = v ^ pos2 / _2
 
 ```
 The only keplerian element we need for this calculation is the semi-major axis.
-```
+```lhaskell
 
 > semi_major_axis = 42165.221455 *~ kilo meter
 
@@ -63,13 +63,13 @@ which gives:
 
 > mu = e\_kin / (1 / r - 1 / 2a).
 
-```
+```lhaskell
 
 > mu = e_kin / (_1 / r - _1 / (_2 * semi_major_axis))
 
 ```
 Wrap up with a main function showing the value of 'mu' in desired units.
-```
+```lhaskell
 
 > main = putStrLn $ "The value used for GM was " ++ show mu
 
