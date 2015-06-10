@@ -3,7 +3,7 @@
 I received a question from Daniel Buckmaster:
 
 > Did you consider adding inaccuracy to units? For example,
-```
+```haskell
 height = 10 *~ meter +- 1
 ```
 > Presumably then inaccuracies could be dealt with automatically over calculations.
@@ -13,7 +13,7 @@ height = 10 *~ meter +- 1
 
 Actually, by having quantities being based on instances of Num you have a lot of flexibility in terms of what you can do with them. If you find or write a library that adds inaccuracy to Num:s you automatically can leverage that when working with dimensional. For example, you could write (assuming normal (gaussian) distribution of the inaccuracy):
 
-```
+```haskell
 module Uncertain (Uncertain (..)) where
 
 rss :: Floating a => a -> a -> a
@@ -36,7 +36,7 @@ instance (Floating a, Eq a) => Num (Uncertain a) where
 
 Then you could use that with dimensional, e.g.:
 
-```
+```haskell
 import Numeric.Units.Dimensional.Prelude
 import Uncertain
 import qualified Prelude
