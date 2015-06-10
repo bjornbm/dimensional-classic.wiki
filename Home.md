@@ -22,12 +22,12 @@ The latest release can be installed with `cabal install dimensional` or download
 
 This implementation of dimensional, built on multiparameter type classes and functional dependencies, is the canonical version.
 
-### dimensional-tf
+### [dimensional-tf](https://github.com/bjornbm/dimensional-tf/)
 
-In addition to the standard dimensional built on Functional Dependencies there is an experimental implementation of dimensional built on (open) Type Families. See [Downloads](Downloads).
+In addition to the standard dimensional built on Functional Dependencies there is an experimental implementation of dimensional built on (open) Type Families. Install with `cabal install dimensional-tf`.
 
 
-### dimensional-dk (the future)
+### [dimensional-dk](https://github.com/bjornbm/dimensional-dk/) (the future)
 
 A new implementation leveraging Data Kinds and Closed Type Families is being drafted on [Github](https://github.com/bjornbm/dimensional-dk/). We believe this will be the new preferred implementation once it is completed.
 
